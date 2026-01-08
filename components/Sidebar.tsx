@@ -91,7 +91,7 @@ const Sidebar: React.FC<Props> = ({ isOpen, onClose }) => {
                 <p>• CTR {"<"} 8% em 48h? <br/><span className="font-bold">→ Troque thumbnail!</span></p>
                 <p>• 80% do sucesso está nos primeiros 30 segundos.</p>
                 <p>• Responda 20-30 comentários na primeira hora.</p>
-                <p className="font-bold italic">"Consistência > Perfeição"</p>
+                <p className="font-bold italic">"Consistência &gt; Perfeição"</p>
               </div>
             </section>
 
